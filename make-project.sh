@@ -89,7 +89,7 @@ mkdir -p -- "$project/app"
 cp -R -- "$template"/{.gitignore,gradle,gradle.properties,gradlew,gradlew.bat} "$project/"
 cp -R -- "$template/app/src" "$project/app/"
 rm -f -- "$project"/app/src/{debug,release}/google-services.json
-rm -rf -- "$project"/gradle/mt-sdks/{build,.gradle,.kotlin}
+rm -rf -- "$project"/gradle/mt-sdks/{build,.gradle,.kotlin} "$project/gradle/gradle-daemon-jvm.properties"
 
 progress 'Đang cập nhật tên project và application ID...'
 [[ -d $main/java/com/example/androidbase ]] || fail 'Template thiếu package Kotlin gốc.'
